@@ -1,832 +1,542 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Siri Sanjeevini Health Care – Dr. Bhavana Gururaj</title>
-  <meta name="description" content="Siri Sanjeevini Health Care – Dr. Bhavana Gururaj, BHMS (Homoeopathy), MS (C&PT), YIC (Yoga), FHPC. Expert Homoeopathic healing in BSK 3rd Stage, Bengaluru." />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Lora:ital,wght@0,400;0,600;1,400&family=Noto+Sans+Kannada:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
-  <style>
-    :root {
-      --gold: #d4a92a; --gold-light: #f0c84a;
-      --teal: #0d7c76; --teal-dark: #074f4b;
-      --glass: rgba(255,255,255,0.08);
-      --glass-border: rgba(212,169,42,0.3);
-      --pink: #c0185e; --pink-light: #e0307a;
-    }
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body { font-family: 'Inter', sans-serif; background: #06201e; color: #eee; overflow-x: hidden; }
-    #particles { position: fixed; inset: 0; pointer-events: none; z-index: 0; }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Siri Sanjeevini Health Care – Dr. Bhavana Gururaj, Homoeopathy, Bengaluru</title>
+<meta name="description" content="Homoeopathy clinic of Dr. Bhavana Gururaj, BHMS, MS (C&amp;PT), YIC, FHPC, in BSK 3rd Stage, Bengaluru. Open Monday to Saturday. Call or WhatsApp 9448579075 for an appointment.">
+<meta name="theme-color" content="#1e4636">
+<link rel="canonical" href="https://sirisanjeevinihealthcare.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Siri Sanjeevini Health Care – Dr. Bhavana Gururaj">
+<meta property="og:description" content="Homoeopathy clinic in BSK 3rd Stage, Bengaluru. Appointments by prior call: 9448579075.">
+<meta property="og:url" content="https://sirisanjeevinihealthcare.vercel.app/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231e4636'/%3E%3Cpath d='M32 54V26' stroke='%23f2a33a' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M32 34C14 34 11 22 12 13c12 0 20 8 20 21zM32 42c16 0 20-10 20-19-12 0-20 7-20 19z' fill='%23cfdfbd'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anek+Kannada:wght@400..700&family=Anek+Latin:wght@400..700&family=Tiro+Devanagari+Sanskrit&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalClinic",
+  "name": "Siri Sanjeevini Health Care",
+  "alternateName": "ಸಿರಿ ಸಂಜೀವಿನಿ ಹೆಲ್ತ್ ಕೇರ್",
+  "url": "https://sirisanjeevinihealthcare.vercel.app/",
+  "telephone": "+919448579075",
+  "email": "sirisanjeevini21@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Sri Anandaa Rama Dhama, #1218, 2nd 'C' Main, 2nd Phase, 7th Block, Hosakerehalli, BSK 3rd Stage",
+    "addressLocality": "Bengaluru",
+    "addressRegion": "Karnataka",
+    "postalCode": "560085",
+    "addressCountry": "IN"
+  },
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "10:00", "closes": "14:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "18:00", "closes": "20:00"}
+  ]
+}
+</script>
+<style>
+:root {
+  --cream: #f5efdd;
+  --paper: #fffaec;
+  --forest: #1e4636;
+  --forest-deep: #163629;
+  --leaf: #cfdfbd;
+  --leaf-soft: #e3ebd1;
+  --moss: #5f8257;
+  --saffron: #f2a33a;
+  --saffron-soft: #fbdfae;
+  --ink: #1b2b22;
+  --ink-2: #43544a;
+  --on-dark: #f8f2df;
+  --on-dark-2: #cddcc6;
+  --gap: 12px;
+  --r: 26px;
+  --pad: 24px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: "Anek Latin", "Anek Kannada", "Noto Sans Kannada", system-ui, sans-serif;
+  font-size: 1.1875rem;
+  line-height: 1.5;
+}
+h1, h2, h3, p, ul, dl, dd, figure { margin: 0; }
+ul { padding: 0; list-style: none; }
+h1, h2, h3 { line-height: 1.12; text-wrap: balance; }
+a { color: inherit; }
+svg { display: block; }
+.kn { font-family: "Anek Kannada", "Noto Sans Kannada", sans-serif; }
+.sa { font-family: "Tiro Devanagari Sanskrit", "Noto Serif Devanagari", serif; }
+.nb { white-space: nowrap; }
+:focus-visible { outline: 4px solid var(--saffron); outline-offset: 3px; box-shadow: 0 0 0 3px var(--forest-deep); }
+.skip { position: absolute; left: 12px; top: -80px; z-index: 10; background: var(--forest); color: var(--on-dark); padding: 12px 20px; border-radius: 12px; }
+.skip:focus { top: 12px; }
 
-    /* NAV */
-    nav {
-      position: fixed; top: 0; width: 100%; z-index: 999;
-      background: rgba(6,32,30,0.85); backdrop-filter: blur(18px);
-      border-bottom: 1px solid var(--glass-border);
-      display: flex; align-items: center; justify-content: space-between;
-      padding: 0 5%; height: 70px;
-    }
-    .nav-brand { display: flex; align-items: center; gap: 12px; }
-    .nav-logo {
-      width: 48px; height: 48px;
-      background: radial-gradient(circle at 40% 40%, rgba(255,255,255,0.3), transparent 60%),
-                  linear-gradient(135deg, var(--pink), #8b0a3a);
-      border-radius: 50%; display: flex; align-items: center; justify-content: center;
-      font-family: 'Cinzel', serif; font-size: 14px; font-weight: 700; color: #fff;
-      box-shadow: 0 0 18px rgba(192,24,94,0.55); animation: pulse 3s ease-in-out infinite;
-      border: 2px solid rgba(255,255,255,0.3); flex-shrink: 0;
-    }
-    @keyframes pulse { 0%,100%{box-shadow:0 0 18px rgba(192,24,94,0.5)} 50%{box-shadow:0 0 34px rgba(192,24,94,0.85)} }
-    .nav-title { font-family: 'Cinzel', serif; font-size: 0.95rem; font-weight: 700; color: var(--gold-light); line-height: 1.2; }
-    .nav-sub { font-size: 0.6rem; color: #a0c4c2; letter-spacing: 1.5px; }
-    .nav-links { display: flex; gap: 24px; list-style: none; }
-    .nav-links a { color: #ccc; text-decoration: none; font-size: 0.8rem; letter-spacing: 1px; text-transform: uppercase; transition: color 0.3s; }
-    .nav-links a:hover { color: var(--gold-light); }
-    .nav-cta {
-      background: linear-gradient(135deg, var(--pink), var(--pink-light));
-      color: #fff; font-weight: 700; padding: 10px 22px; border-radius: 40px;
-      font-size: 0.75rem; letter-spacing: 1px; text-transform: uppercase;
-      text-decoration: none; box-shadow: 0 4px 20px rgba(192,24,94,0.4);
-      transition: transform 0.3s, box-shadow 0.3s;
-    }
-    .nav-cta:hover { transform: translateY(-2px); box-shadow: 0 8px 28px rgba(192,24,94,0.6); }
+.wrap { max-width: 1280px; margin: 0 auto; padding: 0 var(--gap); }
 
-    /* HERO */
-    #hero { position: relative; min-height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; overflow: hidden; }
-    .hero-bg {
-      position: absolute; inset: 0;
-      background: url('hero_bg.png') center/cover no-repeat;
-      filter: brightness(0.3) saturate(1.3); transform: scale(1.05);
-      animation: heroZoom 20s ease-in-out infinite alternate;
-    }
-    @keyframes heroZoom { from{transform:scale(1.05)} to{transform:scale(1.12)} }
-    .hero-overlay {
-      position: absolute; inset: 0;
-      background: linear-gradient(180deg, rgba(6,32,30,0.35) 0%, rgba(13,124,118,0.08) 40%, rgba(6,32,30,0.85) 100%);
-    }
-    .hero-content { position: relative; z-index: 2; max-width: 900px; padding: 0 24px; }
-    .hero-badge {
-      display: inline-flex; align-items: center; gap: 8px;
-      border: 1px solid var(--gold); color: var(--gold-light);
-      font-size: 0.7rem; letter-spacing: 4px; text-transform: uppercase;
-      padding: 6px 20px; border-radius: 30px; margin-bottom: 24px;
-      background: rgba(212,169,42,0.08); animation: fadeUp 0.8s ease both;
-    }
-    .hero-logo-circle {
-      width: 90px; height: 90px;
-      background: radial-gradient(circle at 40% 40%, rgba(255,255,255,0.25), transparent 70%),
-                  linear-gradient(135deg, var(--pink), #8b0a3a);
-      border-radius: 50%; display: flex; align-items: center; justify-content: center;
-      font-family: 'Cinzel', serif; font-size: 26px; font-weight: 700; color: #fff;
-      box-shadow: 0 0 40px rgba(192,24,94,0.6); border: 3px solid rgba(255,255,255,0.3);
-      margin: 0 auto 22px; animation: fadeUp 0.9s 0.1s ease both;
-    }
-    .hero-clinic-kn {
-      font-family: 'Noto Sans Kannada', sans-serif;
-      color: rgba(240,200,74,0.95); font-size: clamp(1.1rem, 2.5vw, 1.5rem);
-      margin-bottom: 8px; animation: fadeUp 1s 0.2s ease both; font-weight: 600;
-    }
-    .hero-title {
-      font-family: 'Cinzel', serif; font-size: clamp(2rem, 5vw, 3.6rem);
-      font-weight: 700; line-height: 1.12; color: #fff;
-      text-shadow: 0 4px 30px rgba(0,0,0,0.8); animation: fadeUp 1s 0.25s ease both;
-    }
-    .hero-title span { color: var(--gold-light); }
-    .hero-doctor {
-      font-family: 'Cinzel', serif; font-size: clamp(1.4rem, 3.5vw, 2.6rem);
-      font-weight: 700; color: var(--pink-light); margin-top: 10px;
-      text-shadow: 0 2px 20px rgba(224,48,122,0.5); animation: fadeUp 1s 0.35s ease both;
-    }
-    .hero-quals {
-      font-size: 0.86rem; color: #aaccc9; letter-spacing: 0.5px;
-      margin: 12px 0 6px; line-height: 1.7; animation: fadeUp 1s 0.45s ease both;
-    }
-    .hero-reg {
-      font-size: 0.75rem; color: rgba(240,200,74,0.7);
-      letter-spacing: 2px; margin-bottom: 24px; animation: fadeUp 1s 0.5s ease both;
-    }
-    .hero-sanskrit {
-      font-family: 'Lora', serif; font-style: italic; font-size: 1rem;
-      color: rgba(240,200,74,0.85); margin: 8px 0 4px; animation: fadeUp 1s 0.55s ease both;
-    }
-    .hero-translate {
-      font-size: 0.78rem; color: #8aaba8; letter-spacing: 1px;
-      margin-bottom: 30px; animation: fadeUp 1s 0.6s ease both;
-    }
-    .btn-group { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; animation: fadeUp 1s 0.75s ease both; }
-    .btn-primary {
-      background: linear-gradient(135deg, var(--pink), var(--pink-light));
-      color: #fff; font-weight: 700; padding: 14px 36px; border-radius: 40px;
-      font-size: 0.88rem; letter-spacing: 1.5px; text-transform: uppercase;
-      text-decoration: none; box-shadow: 0 6px 30px rgba(192,24,94,0.4);
-      transition: transform 0.3s, box-shadow 0.3s;
-    }
-    .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 10px 40px rgba(192,24,94,0.65); }
-    .btn-outline {
-      border: 2px solid var(--teal); color: #a0e4df; background: transparent;
-      padding: 14px 36px; border-radius: 40px;
-      font-size: 0.88rem; letter-spacing: 1.5px; text-transform: uppercase;
-      text-decoration: none; transition: all 0.3s;
-    }
-    .btn-outline:hover { background: var(--teal); color: #fff; }
-    .scroll-indicator {
-      position: absolute; bottom: 30px; left: 50%; transform: translateX(-50%);
-      display: flex; flex-direction: column; align-items: center; gap: 6px;
-      z-index: 2; animation: fadeUp 1s 1.2s ease both;
-    }
-    .scroll-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--gold); opacity: 0.6; animation: bounce 1.5s ease-in-out infinite; }
-    .scroll-dot:nth-child(2){animation-delay:0.2s; opacity:0.4}
-    .scroll-dot:nth-child(3){animation-delay:0.4s; opacity:0.2}
-    @keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
-    @keyframes fadeUp { from{opacity:0;transform:translateY(30px)} to{opacity:1;transform:translateY(0)} }
+/* Header */
+header .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; column-gap: 28px; padding-block: 12px; }
+.brand { display: none; font-weight: 650; font-size: 1.3rem; text-decoration: none; }
+nav ul { display: flex; flex-wrap: wrap; column-gap: 2px; margin-inline: -4px; }
+nav a { display: block; padding: 10px 8px; font-size: 1.0625rem; font-weight: 550; text-decoration: none; border-radius: 12px; transition: background-color .2s; }
+nav a:hover { background: var(--leaf); }
 
-    /* TICKER */
-    .veda-strip {
-      background: linear-gradient(90deg, var(--teal-dark), #0d7c76, var(--teal-dark));
-      border-top: 1px solid rgba(212,169,42,0.3); border-bottom: 1px solid rgba(212,169,42,0.3);
-      overflow: hidden; padding: 16px 0;
-    }
-    .veda-ticker { display: flex; gap: 60px; white-space: nowrap; animation: ticker 40s linear infinite; }
-    .veda-ticker:hover { animation-play-state: paused; }
-    @keyframes ticker { from{transform:translateX(0)} to{transform:translateX(-50%)} }
-    .ticker-item { font-family: 'Lora', serif; font-style: italic; color: var(--gold-light); font-size: 0.93rem; }
-    .ticker-item span { color: #cde5e3; font-style: normal; font-size: 0.8rem; margin-left: 6px; }
+/* Tiles */
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap); }
+.tile { position: relative; overflow: hidden; grid-column: 1 / -1; min-width: 0; border-radius: var(--r); padding: var(--pad); background: var(--paper); }
+.half { grid-column: span 1; }
+.dark { background: var(--forest); color: var(--on-dark); }
+.sage { background: var(--leaf); }
+.soft { background: var(--leaf-soft); }
+.warm { background: var(--saffron-soft); }
+a.tile { text-decoration: none; display: flex; flex-direction: column; transition: transform .25s ease, box-shadow .25s ease; }
+@media (hover: hover) {
+  a.tile:hover { transform: translateY(-3px); box-shadow: 0 12px 26px -12px rgba(22, 54, 41, .45); }
+}
+a.tile:active { transform: none; }
+section { scroll-margin-top: 16px; padding-top: 64px; }
+section > h2 { font-size: clamp(2rem, 1.5rem + 2vw, 3rem); font-weight: 650; letter-spacing: -.015em; padding-inline: 8px; }
+section > .lead { max-width: 60ch; padding: 10px 8px 0; color: var(--ink-2); }
+section > .grid { margin-top: 24px; }
 
-    /* SECTIONS */
-    section { position: relative; z-index: 1; }
-    .section-inner { max-width: 1100px; margin: 0 auto; padding: 90px 24px; }
-    .section-label { font-size: 0.7rem; letter-spacing: 4px; text-transform: uppercase; color: var(--gold); margin-bottom: 10px; }
-    .section-title { font-family: 'Cinzel', serif; font-size: clamp(1.8rem, 3.5vw, 2.8rem); font-weight: 700; color: #fff; margin-bottom: 16px; }
-    .section-title span { color: var(--gold-light); }
-    .section-divider { width: 60px; height: 3px; background: linear-gradient(90deg, var(--pink), transparent); border-radius: 2px; margin-bottom: 20px; }
-    .section-desc { color: #aaccc9; line-height: 1.9; max-width: 680px; }
+/* Hero */
+.name { display: flex; flex-direction: column; gap: 14px; min-height: 380px; padding-top: 30px; }
+.name > * { position: relative; }
+.name .kn { font-size: clamp(1.35rem, 1rem + 1.6vw, 2.1rem); font-weight: 600; line-height: 1.35; color: var(--saffron); }
+.name h1 { font-size: clamp(2.9rem, 1.6rem + 5.2vw, 5.6rem); font-weight: 650; letter-spacing: -.03em; line-height: .95; }
+.name .where { margin-top: auto; max-width: 15ch; font-size: 1.25rem; line-height: 1.35; color: var(--on-dark-2); }
+.sprig { position: absolute !important; pointer-events: none; }
+.name .sprig { right: -26px; bottom: -22px; width: 176px; }
+.act { gap: 26px; justify-content: space-between; padding: 20px; }
+.act svg { width: 38px; height: 38px; }
+.act strong { display: block; font-size: 1.6rem; font-weight: 650; line-height: 1.1; }
+.act span span { display: block; margin-top: 4px; font-size: 1.125rem; }
+.call { background: var(--saffron); }
+.wa { background: var(--leaf); }
 
-    /* ABOUT */
-    #about { background: linear-gradient(180deg, #06201e 0%, #081f1d 100%); }
-    .about-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: 60px; align-items: center; }
-    .about-image-wrap { position: relative; }
-    .about-img-placeholder {
-      width: 100%; aspect-ratio: 3/4;
-      background: linear-gradient(145deg, #1a0a1a, #2b1040, #0d3d3a);
-      display: flex; flex-direction: column; align-items: center; justify-content: center;
-      border-radius: 24px; border: 1px solid rgba(192,24,94,0.3);
-      box-shadow: 0 20px 60px rgba(0,0,0,0.5); gap: 18px; position: relative; overflow: hidden;
-    }
-    .about-img-placeholder::before {
-      content: ''; position: absolute; inset: 0;
-      background: radial-gradient(ellipse at 50% 30%, rgba(192,24,94,0.15), transparent 70%);
-    }
-    .doc-initials-big {
-      width: 110px; height: 110px;
-      background: radial-gradient(circle at 40% 40%, rgba(255,255,255,0.2), transparent 60%),
-                  linear-gradient(135deg, var(--pink), #7a0830);
-      border-radius: 50%; display: flex; align-items: center; justify-content: center;
-      font-family: 'Cinzel', serif; font-size: 32px; font-weight: 700; color: #fff;
-      box-shadow: 0 0 50px rgba(192,24,94,0.5); border: 3px solid rgba(255,255,255,0.25); position: relative;
-    }
-    .doc-name-tag { font-family: 'Cinzel', serif; color: var(--gold-light); font-size: 1.1rem; font-weight: 700; text-align: center; position: relative; }
-    .doc-clinic-tag { font-size: 0.75rem; color: #8bb8b5; letter-spacing: 2px; text-align: center; text-transform: uppercase; position: relative; }
-    .about-badge {
-      position: absolute; bottom: -18px; right: -18px;
-      background: linear-gradient(135deg, var(--pink), #8b0a3a);
-      color: #fff; padding: 18px 22px; border-radius: 18px;
-      text-align: center; font-weight: 700; box-shadow: 0 8px 30px rgba(192,24,94,0.4);
-    }
-    .about-badge .num { font-family: 'Cinzel', serif; font-size: 2.2rem; display: block; }
-    .about-badge .lbl { font-size: 0.68rem; letter-spacing: 1px; }
-    .quals-list { display: flex; flex-direction: column; gap: 10px; margin: 22px 0; }
-    .qual-item {
-      display: flex; align-items: center; gap: 12px;
-      background: var(--glass); border: 1px solid var(--glass-border);
-      border-radius: 10px; padding: 12px 16px;
-      backdrop-filter: blur(6px); font-size: 0.88rem; color: #cde5e3;
-    }
-    .qual-icon { font-size: 1.1rem; flex-shrink: 0; }
-    .quote-block {
-      background: var(--glass); border-left: 3px solid var(--pink);
-      border-radius: 0 12px 12px 0; padding: 20px 24px; margin: 22px 0;
-      backdrop-filter: blur(8px);
-    }
-    .quote-sanskrit { font-family: 'Lora', serif; font-style: italic; color: var(--gold-light); font-size: 1rem; margin-bottom: 6px; }
-    .quote-meaning { color: #8bb8b5; font-size: 0.82rem; line-height: 1.6; }
+.status-head { display: flex; align-items: center; gap: 12px; }
+.lamp { width: 18px; height: 18px; border-radius: 50%; background: #a9b09f; flex: none; }
+.is-open .lamp { background: #2f8a4c; box-shadow: 0 0 0 6px rgba(47, 138, 76, .2); }
+.status h2 { font-size: 2.1rem; font-weight: 650; letter-spacing: -.015em; }
+.status .next { margin-top: 6px; font-size: 1.25rem; }
+.day { position: relative; height: 62px; margin-top: 22px; }
+.day .track { position: absolute; inset: 8px 0 auto; height: 16px; border-radius: 8px; background: #e6dfc8; }
+.day .slot { position: absolute; top: 8px; height: 16px; border-radius: 8px; background: var(--moss); }
+.day .tick { position: absolute; top: 32px; transform: translateX(-50%); font-size: 1.0625rem; white-space: nowrap; }
+.day .now { position: absolute; top: 0; width: 8px; height: 32px; margin-left: -4px; border-radius: 4px; background: var(--saffron); border: 1.5px solid var(--forest-deep); }
+.day.sunday .slot { background: #cfc8b0; }
+[hidden] { display: none !important; }
 
-    /* SERVICES */
-    #services { background: #061b19; }
-    .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin-top: 50px; }
-    .service-card {
-      background: var(--glass); border: 1px solid var(--glass-border);
-      border-radius: 20px; padding: 36px 28px; backdrop-filter: blur(12px);
-      transition: transform 0.4s, box-shadow 0.4s, border-color 0.4s;
-      position: relative; overflow: hidden;
-    }
-    .service-card::before {
-      content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
-      background: linear-gradient(90deg, transparent, var(--pink), transparent);
-      opacity: 0; transition: opacity 0.4s;
-    }
-    .service-card:hover::before { opacity: 1; }
-    .service-card:hover { transform: translateY(-8px); box-shadow: 0 24px 60px rgba(0,0,0,0.4); border-color: rgba(192,24,94,0.4); }
-    .service-icon {
-      width: 64px; height: 64px; border-radius: 16px;
-      background: linear-gradient(135deg, rgba(192,24,94,0.25), rgba(212,169,42,0.1));
-      display: flex; align-items: center; justify-content: center;
-      font-size: 2rem; margin-bottom: 20px; border: 1px solid rgba(192,24,94,0.2);
-    }
-    .service-name { font-family: 'Cinzel', serif; font-size: 1.05rem; color: var(--gold-light); margin-bottom: 10px; }
-    .service-desc { color: #8bb8b5; font-size: 0.87rem; line-height: 1.7; }
-    .service-verse {
-      margin-top: 16px; font-family: 'Lora', serif; font-style: italic;
-      color: rgba(212,169,42,0.6); font-size: 0.78rem;
-      border-top: 1px solid rgba(212,169,42,0.15); padding-top: 14px;
-    }
+.doctor h2 { font-size: clamp(1.9rem, 1.4rem + 1.6vw, 2.7rem); font-weight: 650; letter-spacing: -.015em; }
+.doctor p { margin-top: 8px; font-size: 1.25rem; }
+.years { display: flex; align-items: center; gap: 18px; }
+.years b { font-size: clamp(4.4rem, 3rem + 4vw, 6.4rem); font-weight: 650; letter-spacing: -.05em; line-height: .85; }
+.years span { font-size: 1.35rem; line-height: 1.2; max-width: 9ch; }
 
-    /* YOUTUBE */
-    #interviews { background: linear-gradient(135deg, #06201e 0%, #0a2c28 50%, #06201e 100%); }
-    .yt-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 28px; margin-top: 50px; }
-    .yt-card {
-      background: var(--glass); border: 1px solid rgba(192,24,94,0.25);
-      border-radius: 20px; overflow: hidden; transition: transform 0.4s, box-shadow 0.4s;
-    }
-    .yt-card:hover { transform: translateY(-6px); box-shadow: 0 20px 50px rgba(192,24,94,0.15); }
-    .yt-embed { position: relative; width: 100%; padding-top: 56.25%; }
-    .yt-embed iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none; }
-    .yt-placeholder { width: 100%; padding-top: 56.25%; position: relative; background: linear-gradient(135deg, #1a0a1a, #0d3d3a); }
-    .yt-placeholder-inner { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; }
-    .yt-play-btn {
-      width: 64px; height: 64px; border-radius: 50%;
-      background: rgba(255,0,0,0.85); display: flex; align-items: center; justify-content: center;
-      font-size: 1.6rem; cursor: pointer; transition: transform 0.3s;
-    }
-    .yt-play-btn:hover { transform: scale(1.1); }
-    .yt-placeholder-text { color: #6a9e9a; font-size: 0.8rem; letter-spacing: 1px; }
-    .yt-card-body { padding: 18px 20px; }
-    .yt-card-title { font-family: 'Cinzel', serif; color: var(--gold-light); font-size: 0.95rem; margin-bottom: 6px; }
-    .yt-card-desc { color: #8bb8b5; font-size: 0.82rem; line-height: 1.6; }
+/* About */
+.bio { font-size: 1.3rem; line-height: 1.5; }
+.bio p + p { margin-top: 18px; }
+.bio .reg { display: inline-block; font-size: 1.1875rem; font-weight: 600; background: var(--leaf-soft); border-radius: 12px; padding: 8px 14px; }
+.qual h3 { font-size: 2rem; font-weight: 650; letter-spacing: -.015em; }
+.qual p { margin-top: 8px; }
 
-    /* STATS */
-    #stats {
-      background: linear-gradient(90deg, var(--teal-dark) 0%, #0a3533 50%, var(--teal-dark) 100%);
-      border-top: 1px solid rgba(212,169,42,0.2); border-bottom: 1px solid rgba(212,169,42,0.2);
-    }
-    .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; text-align: center; }
-    .stat-item { padding: 20px; }
-    .stat-num {
-      font-family: 'Cinzel', serif; font-size: 3rem; font-weight: 700;
-      background: linear-gradient(135deg, var(--gold-light), #fff);
-      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
-    }
-    .stat-label { color: #8bb8b5; font-size: 0.8rem; letter-spacing: 2px; margin-top: 6px; }
+/* Services */
+.svc { min-height: 210px; }
+.svc h3 { font-size: 1.65rem; font-weight: 650; letter-spacing: -.01em; }
+.svc p { margin-top: 10px; }
+.svc .ask { margin-top: auto; padding-top: 20px; font-weight: 600; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px; text-decoration-color: var(--saffron); }
+.svc.warm .ask { text-decoration-color: var(--forest); }
+.svc > * { position: relative; }
+.svc .sprig { right: -40px; top: -20px; width: 210px; transform: rotate(38deg); opacity: .5; display: none; }
 
-    /* VEDAS */
-    #vedas { background: linear-gradient(135deg, #06201e 0%, #0a2c28 50%, #06201e 100%); position: relative; }
-    .vedas-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 28px; margin-top: 50px; }
-    .veda-card {
-      background: linear-gradient(145deg, rgba(13,124,118,0.1), rgba(6,32,30,0.6));
-      border: 1px solid rgba(212,169,42,0.2); border-radius: 20px; padding: 36px 30px;
-      text-align: center; transition: transform 0.4s, box-shadow 0.4s; position: relative;
-    }
-    .veda-card:hover { transform: translateY(-6px); box-shadow: 0 20px 50px rgba(212,169,42,0.1); }
-    .veda-source {
-      font-size: 0.65rem; letter-spacing: 3px; text-transform: uppercase; color: var(--teal);
-      margin-bottom: 16px; background: rgba(13,124,118,0.2); padding: 4px 14px; border-radius: 20px; display: inline-block;
-    }
-    .veda-text { font-family: 'Lora', serif; font-style: italic; font-size: 1.05rem; color: var(--gold-light); line-height: 1.8; margin-bottom: 16px; }
-    .veda-translation { font-size: 0.85rem; color: #8bb8b5; line-height: 1.7; }
-    .veda-om {
-      position: absolute; top: -18px; left: 50%; transform: translateX(-50%);
-      width: 36px; height: 36px; background: linear-gradient(135deg, var(--gold), #b8870e);
-      border-radius: 50%; display: flex; align-items: center; justify-content: center;
-      font-size: 1rem; color: #06201e; font-weight: 700; box-shadow: 0 4px 20px rgba(212,169,42,0.4);
-    }
+/* Talks */
+.video { padding: 0; display: flex; flex-direction: column; }
+.screen { position: relative; aspect-ratio: 16 / 9; background: var(--forest-deep); overflow: hidden; }
+.screen img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .4s ease; }
+.screen iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+@media (hover: hover) { .video:hover .screen img { transform: scale(1.03); } }
+.cap { flex: 1; display: flex; flex-direction: column; align-items: flex-start; padding: 20px var(--pad) 24px; }
+.video h3 { font-size: 1.45rem; font-weight: 650; }
+.cap p { margin: 6px 0 18px; color: var(--ink-2); }
+.play { margin-top: auto; display: flex; align-items: center; gap: 10px; min-height: 52px; padding: 4px 22px 4px 18px; border: 0; border-radius: 16px; background: var(--saffron); color: var(--ink); font: inherit; font-weight: 650; cursor: pointer; }
+.play::after { content: ""; position: absolute; inset: 0; }
+.play svg { width: 20px; height: 20px; }
 
-    /* CONTACT */
-    #contact { background: #061b19; }
-    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: start; }
-    .contact-info { display: flex; flex-direction: column; gap: 18px; }
-    .contact-item {
-      display: flex; align-items: flex-start; gap: 16px;
-      background: var(--glass); border: 1px solid var(--glass-border);
-      border-radius: 14px; padding: 20px; backdrop-filter: blur(6px);
-      text-decoration: none; transition: border-color 0.3s, transform 0.3s; color: inherit;
-    }
-    a.contact-item:hover { border-color: rgba(192,24,94,0.5); transform: translateX(4px); }
-    .contact-icon {
-      width: 46px; height: 46px; border-radius: 12px;
-      background: linear-gradient(135deg, var(--pink), var(--teal-dark));
-      display: flex; align-items: center; justify-content: center;
-      font-size: 1.25rem; flex-shrink: 0;
-    }
-    .contact-label { color: #6a9e9a; font-size: 0.7rem; letter-spacing: 2px; text-transform: uppercase; }
-    .contact-value { color: #cde5e3; font-size: 0.95rem; margin-top: 3px; line-height: 1.6; }
-    .map-wrap { border-radius: 20px; overflow: hidden; border: 1px solid rgba(192,24,94,0.3); box-shadow: 0 20px 60px rgba(0,0,0,0.5); }
-    .map-wrap iframe { width: 100%; height: 380px; border: none; display: block; }
-    .map-link-btn {
-      display: block; width: 100%;
-      background: linear-gradient(135deg, var(--pink), var(--pink-light));
-      color: #fff; font-weight: 700; text-align: center; padding: 14px;
-      font-size: 0.85rem; letter-spacing: 1.5px; text-transform: uppercase;
-      text-decoration: none; transition: filter 0.3s;
-    }
-    .map-link-btn:hover { filter: brightness(1.15); }
-    .call-card {
-      background: linear-gradient(135deg, rgba(192,24,94,0.15), rgba(13,124,118,0.1));
-      border: 1px solid rgba(192,24,94,0.35); border-radius: 24px; padding: 36px;
-      text-align: center; backdrop-filter: blur(12px); position: relative; overflow: hidden;
-    }
-    .call-card::before {
-      content: ''; position: absolute; inset: 0;
-      background: radial-gradient(ellipse at 50% 0%, rgba(192,24,94,0.12), transparent 70%);
-    }
-    .call-card-title { font-family: 'Cinzel', serif; font-size: 1.4rem; color: var(--gold-light); margin-bottom: 8px; position: relative; }
-    .call-card-sub { color: #8bb8b5; font-size: 0.82rem; margin-bottom: 24px; position: relative; }
-    .phone-link {
-      display: inline-flex; align-items: center; gap: 12px;
-      background: linear-gradient(135deg, var(--pink), var(--pink-light));
-      color: #fff; text-decoration: none; padding: 16px 32px; border-radius: 50px;
-      font-family: 'Cinzel', serif; font-size: 1.4rem; font-weight: 700; letter-spacing: 2px;
-      box-shadow: 0 8px 30px rgba(192,24,94,0.4);
-      transition: transform 0.3s, box-shadow 0.3s; margin-bottom: 18px; position: relative;
-    }
-    .phone-link:hover { transform: translateY(-3px) scale(1.02); box-shadow: 0 14px 40px rgba(192,24,94,0.6); }
-    .email-link {
-      display: inline-flex; align-items: center; gap: 10px;
-      color: var(--gold-light); text-decoration: none; font-size: 1rem; position: relative; transition: color 0.3s;
-    }
-    .email-link:hover { color: #fff; }
-    .appt-note { margin-top: 20px; padding: 14px 18px; background: rgba(255,255,255,0.05); border-radius: 12px; font-size: 0.8rem; color: #8bb8b5; line-height: 1.6; position: relative; }
+/* Verses */
+.verse { display: flex; flex-direction: column; gap: 16px; }
+.verse .sa { font-size: 1.6rem; line-height: 1.6; }
+.verse .src { margin-top: auto; font-weight: 600; }
+.verse.big .sa { font-size: clamp(1.75rem, 1.1rem + 2.7vw, 3.1rem); line-height: 1.5; }
+.verse.big p:last-child { font-size: 1.35rem; color: var(--on-dark-2); }
 
-    /* FOOTER */
-    footer { background: #040f0e; border-top: 1px solid rgba(212,169,42,0.2); text-align: center; padding: 40px 24px; }
-    .footer-logo { font-family: 'Cinzel', serif; font-size: 1.5rem; color: var(--gold-light); margin-bottom: 6px; }
-    .footer-doctor { color: var(--pink-light); font-family: 'Cinzel', serif; font-size: 0.95rem; margin-bottom: 10px; }
-    .footer-verse { font-family: 'Lora', serif; font-style: italic; color: rgba(212,169,42,0.6); font-size: 0.85rem; margin-bottom: 20px; }
-    .footer-links { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; margin-bottom: 20px; }
-    .footer-links a { color: #6a9e9a; text-decoration: none; font-size: 0.8rem; transition: color 0.3s; }
-    .footer-links a:hover { color: var(--gold-light); }
-    .footer-copy { color: #3d6b67; font-size: 0.72rem; }
+/* Contact */
+.map { padding: 0; min-height: 360px; display: flex; flex-direction: column; }
+.map iframe { flex: 1; width: 100%; min-height: 320px; border: 0; display: block; }
+.map a { display: block; padding: 18px var(--pad); background: var(--forest); color: var(--on-dark); font-weight: 600; font-size: 1.25rem; }
+.map a:hover { background: var(--forest-deep); }
+#contact h3 { font-size: 1.5rem; font-weight: 650; margin-bottom: 10px; }
+address { font-style: normal; font-size: 1.25rem; }
+.hours div { display: flex; flex-wrap: wrap; justify-content: space-between; column-gap: 20px; padding: 10px 0; border-top: 1.5px solid rgba(27, 43, 34, .18); }
+.hours dt { font-weight: 600; }
+.hours dd { text-align: right; }
+.hours + p { margin-top: 10px; }
+.reach strong { font-size: 1.6rem; font-weight: 650; line-height: 1.15; overflow-wrap: anywhere; }
+.reach.mail strong { font-size: 1.3rem; }
 
-    .ornament { position: absolute; pointer-events: none; opacity: 0.06; font-size: 8rem; animation: floatOrn 8s ease-in-out infinite alternate; }
-    @keyframes floatOrn { from{transform:translateY(0) rotate(-5deg)} to{transform:translateY(-20px) rotate(5deg)} }
-    .reveal { opacity: 0; transform: translateY(40px); transition: opacity 0.7s ease, transform 0.7s ease; }
-    .reveal.visible { opacity: 1; transform: translateY(0); }
+footer { padding: 40px 8px 110px; color: var(--ink-2); font-size: 1.0625rem; }
+footer p + p { margin-top: 4px; }
 
-    @media(max-width: 900px) {
-      .about-grid { grid-template-columns: 1fr; gap: 40px; }
-      .about-grid .about-image-wrap { max-width: 300px; margin: 0 auto; }
-    }
-    @media(max-width: 768px) {
-      .contact-grid { grid-template-columns: 1fr; gap: 40px; }
-      .stats-grid { grid-template-columns: repeat(2, 1fr); }
-      .nav-links { display: none; }
-      .phone-link { font-size: 1.1rem; padding: 14px 24px; }
-    }
-  </style>
+/* Phone call bar */
+.bar { position: fixed; inset: auto 0 0; z-index: 5; display: flex; gap: 10px; padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); background: var(--cream); border-top: 1.5px solid #d9d0b5; transform: translateY(110%); visibility: hidden; transition: transform .25s ease, visibility .25s; }
+.bar.show { transform: none; visibility: visible; }
+.bar a { flex: 1; text-align: center; padding: 14px 8px; border-radius: 16px; font-weight: 650; font-size: 1.25rem; line-height: 1.2; text-decoration: none; }
+
+@media (min-width: 640px) {
+  :root { --gap: 16px; --pad: 30px; --r: 32px; }
+  .qual, .svc, .reach, .s-half { grid-column: span 1; }
+  .name { min-height: 440px; }
+  .name .sprig { width: 340px; }
+}
+@media (min-width: 1000px) {
+  .wrap { padding-inline: 24px; }
+  .brand { display: block; }
+  nav a { padding-inline: 14px; }
+  .bar { display: none; }
+  footer { padding-bottom: 48px; }
+  section { padding-top: 96px; }
+  .grid { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .name { grid-column: 1 / span 7; grid-row: 1 / span 2; padding: 40px; min-height: 520px; }
+  .name .sprig { width: 340px; right: -24px; bottom: -44px; }
+  .hero { grid-template-columns: repeat(7, minmax(0, 1fr)) repeat(2, minmax(0, 2.5fr)); }
+  .hero .call { grid-column: 8; }
+  .hero .wa { grid-column: 9; }
+  .status { grid-column: 8 / -1; display: flex; flex-direction: column; justify-content: center; }
+  .doctor { grid-column: 1 / span 7; }
+  .years { grid-column: 8 / -1; }
+  .act { padding: 26px; min-height: 190px; }
+  .bio { grid-column: 1 / span 6; grid-row: 1 / span 2; padding: 38px; font-size: 1.4rem; }
+  .qual { grid-column: span 3; }
+  .svc { grid-column: span 3; min-height: 290px; }
+  .svc.wide { grid-column: span 6; padding-right: 210px; }
+  .svc.wide .sprig { display: block; }
+  .svc.wide h3 { font-size: 2.2rem; }
+  .svc.wide p { font-size: 1.3rem; }
+  .video { grid-column: span 6; }
+  .lead-video { grid-column: 1 / -1; flex-direction: row; }
+  .lead-video .screen { width: 62%; flex: none; }
+  .lead-video .cap { padding: 38px; }
+  .lead-video h3 { font-size: 2.4rem; }
+  .lead-video p { font-size: 1.3rem; margin-top: 14px; }
+  .verse { grid-column: span 4; }
+  .verse.big { grid-column: 1 / -1; padding: 48px 40px; }
+  .map { grid-column: 1 / span 7; grid-row: 1 / span 2; }
+  .addr, .hrs { grid-column: 8 / -1; }
+  .reach { grid-column: span 4; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; }
+}
+</style>
 </head>
 <body>
-<canvas id="particles"></canvas>
+<a class="skip" href="#main">Skip to content</a>
 
-<!-- NAV -->
-<nav>
-  <div class="nav-brand">
-    <div class="nav-logo">SC</div>
-    <div>
-      <div class="nav-title">Siri Sanjeevini</div>
-      <div class="nav-sub">Health Care &nbsp;&bull;&nbsp; Dr. Bhavana Gururaj</div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <path id="lf" d="M0 0C14-30 58-42 104-22C76 12 28 22 0 0Z"/>
+    <symbol id="sprig" viewBox="0 0 320 400">
+      <path d="M150 400C158 300 150 190 176 62" fill="none" stroke="#8fb07f" stroke-width="5" stroke-linecap="round"/>
+      <g fill="#8fb07f">
+        <use href="#lf" transform="translate(155 318) rotate(-14) scale(1.3)"/>
+        <use href="#lf" transform="translate(157 214) rotate(-26) scale(1.12)"/>
+        <use href="#lf" transform="translate(167 126) rotate(-38) scale(.86)"/>
+      </g>
+      <g fill="#5f8a63">
+        <use href="#lf" transform="translate(155 290) scale(-1 1) rotate(-20) scale(1.3)"/>
+        <use href="#lf" transform="translate(157 184) scale(-1 1) rotate(-32) scale(1.08)"/>
+        <use href="#lf" transform="translate(169 104) scale(-1 1) rotate(-46) scale(.8)"/>
+      </g>
+      <circle cx="178" cy="46" r="20" fill="#f2a33a"/>
+    </symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 2.5 9.7 2l2 5-2.3 1.8a13 13 0 0 0 5.8 5.8l1.8-2.3 5 2-.5 3.1A4.4 4.4 0 0 1 17 21C9.300 20.600 3.400 14.700 3 7a4.400 4.400 0 0 1 3.600-4.500Z"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.600 15.100L2 22l5-1.300A10 10 0 1 0 12 2Zm-4 8.700h8v1.800H8v-1.800Zm0-3.400h8v1.800H8V7.300Zm0 6.800h5.300v1.800H8v-1.800Z"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M5 2.500v19l16-9.500z"/></symbol>
+  </defs>
+</svg>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#main">Siri Sanjeevini Health Care</a>
+    <nav aria-label="Page sections">
+      <ul>
+        <li><a href="#about">Doctor</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#talks">Talks</a></li>
+        <li><a href="#verses">Verses</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+
+  <div class="grid hero" id="hero">
+    <div class="tile dark name">
+      <svg class="sprig" viewBox="0 0 320 400" aria-hidden="true"><use href="#sprig"/></svg>
+      <h1>Siri Sanjeevini Health Care</h1>
+      <p class="kn" lang="kn">ಸಿರಿ ಸಂಜೀವಿನಿ ಹೆಲ್ತ್ ಕೇರ್</p>
+      <p class="where">Homoeopathy clinic in BSK 3rd Stage, Bengaluru</p>
     </div>
-  </div>
-  <ul class="nav-links">
-    <li><a href="#about">About</a></li>
-    <li><a href="#services">Services</a></li>
-    <li><a href="#interviews">Interviews</a></li>
-    <li><a href="#vedas">Vedic Wisdom</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul>
-  <a href="tel:9448579075" class="nav-cta">📞 Call Now</a>
-</nav>
 
-<!-- HERO -->
-<section id="hero">
-  <div class="hero-bg"></div>
-  <div class="hero-overlay"></div>
-  <div class="hero-content">
-    <div class="hero-badge">✦ Homoeopathic Healing ✦</div>
-    <div class="hero-logo-circle">SC</div>
-    <p class="hero-clinic-kn">ಸಿರಿ ಸಂಜೀವಿನಿ ಹೆಲ್ತ್ ಕೇರ್</p>
-    <h1 class="hero-title">Siri <span>Sanjeevini</span><br>Health Care</h1>
-    <div class="hero-doctor">Dr. Bhavana Gururaj</div>
-    <p class="hero-quals">
-      BHMS (Homoeopathy) &nbsp;&middot;&nbsp; MS (C&amp;PT) &nbsp;&middot;&nbsp; YIC (Yoga)<br>
-      FHPC &ndash; Fellowship in Homoeopathic Psychiatry &amp; Counseling
-    </p>
-    <p class="hero-reg">Reg. No. A-7667</p>
-    <p class="hero-sanskrit">ॐ सर्वे भवन्तु सुखिनः। सर्वे सन्तु निरामयाः।</p>
-    <p class="hero-translate">May all beings be happy. May all beings be free from illness.</p>
-    <div class="btn-group">
-      <a href="tel:9448579075" class="btn-primary">📞 Call for Consultation</a>
-      <a href="#contact" class="btn-outline">Find Clinic</a>
+    <a class="tile half act call" href="tel:+919448579075">
+      <svg aria-hidden="true"><use href="#i-phone"/></svg>
+      <span><strong>Call</strong> <span>9448579075</span></span>
+    </a>
+    <a class="tile half act wa" href="https://wa.me/919448579075" target="_blank" rel="noopener">
+      <svg aria-hidden="true"><use href="#i-chat"/></svg>
+      <span><strong>WhatsApp</strong> <span>9448579075</span></span>
+    </a>
+
+    <div class="tile status" id="status">
+      <div class="status-head"><span class="lamp" aria-hidden="true"></span><h2 id="st-title">Clinic hours</h2></div>
+      <p class="next" id="st-next">Monday to Saturday, 10 AM–2 PM and 6–8 PM</p>
+      <div class="day" id="day" role="img" aria-label="Clinic sessions: 10 AM to 2 PM and 6 PM to 8 PM, Monday to Saturday">
+        <span class="track"></span>
+        <span class="slot" style="left:8.333%;width:33.333%"></span>
+        <span class="slot" style="left:75%;width:16.667%"></span>
+        <span class="tick" style="left:8.333%">10 AM</span>
+        <span class="tick" style="left:41.667%">2 PM</span>
+        <span class="tick" style="left:75%">6 PM</span>
+        <span class="tick" style="left:91.667%">8 PM</span>
+        <span class="now" id="now" hidden></span>
+      </div>
+      <p>Appointments by prior call.</p>
     </div>
-  </div>
-  <div class="scroll-indicator">
-    <div class="scroll-dot"></div>
-    <div class="scroll-dot"></div>
-    <div class="scroll-dot"></div>
-  </div>
-</section>
 
-<!-- TICKER -->
-<div class="veda-strip">
-  <div class="veda-ticker">
-    <span class="ticker-item">🌿 &ldquo;Dharma Artha Kaama Mookshaanaam Arogyam Moolamuthamam&rdquo; <span>&mdash; Health is the foundation of all life goals</span></span>
-    <span class="ticker-item">🏥 Dr. Bhavana Gururaj &nbsp;&middot;&nbsp; BHMS &middot; MS (C&amp;PT) &middot; YIC &middot; FHPC <span>&mdash; Reg. No. A-7667</span></span>
-    <span class="ticker-item">📞 Call: 9448579075 <span>&mdash; Siri Sanjeevini Health Care, BSK 3rd Stage, Bengaluru &ndash; 560085</span></span>
-    <span class="ticker-item">☀️ स्वस्थस्य स्वास्थ्य रक्षणम् <span>&mdash; Preserve the health of the healthy</span></span>
-    <span class="ticker-item">🌺 देहो देवालयः प्रोक्तः <span>&mdash; The body is said to be a temple</span></span>
-    <span class="ticker-item">🌿 &ldquo;Dharma Artha Kaama Mookshaanaam Arogyam Moolamuthamam&rdquo; <span>&mdash; Health is the foundation of all life goals</span></span>
-    <span class="ticker-item">🏥 Dr. Bhavana Gururaj &nbsp;&middot;&nbsp; BHMS &middot; MS (C&amp;PT) &middot; YIC &middot; FHPC <span>&mdash; Reg. No. A-7667</span></span>
-    <span class="ticker-item">📞 Call: 9448579075 <span>&mdash; Siri Sanjeevini Health Care, BSK 3rd Stage, Bengaluru &ndash; 560085</span></span>
-    <span class="ticker-item">☀️ स्वस्थस्य स्वास्थ्य रक्षणम् <span>&mdash; Preserve the health of the healthy</span></span>
-    <span class="ticker-item">🌺 देहो देवालयः प्रोक्तः <span>&mdash; The body is said to be a temple</span></span>
+    <div class="tile soft doctor">
+      <h2>Dr. Bhavana Gururaj</h2>
+      <p>BHMS (Homoeopathy), <span class="nb">MS (C&amp;PT),</span> <span class="nb">YIC (Yoga),</span> FHPC</p>
+      <p>Reg. No. A-7667</p>
+    </div>
+    <div class="tile warm years"><b>20+</b><span>years of experience</span></div>
   </div>
+
+  <section id="about" aria-labelledby="h-about">
+    <h2 id="h-about">About the doctor</h2>
+    <div class="grid">
+      <div class="tile bio">
+        <p>Dr. Bhavana Gururaj is a homoeopathic physician practising in BSK 3rd Stage, Bengaluru.</p>
+        <p>Her work brings together constitutional homoeopathy, yoga therapy, and homoeopathic psychiatry and counselling. Care is personal and gentle, guided by classical homoeopathic principles and Vedic ideas of wellness.</p>
+        <p class="reg">Registration No. A-7667</p>
+      </div>
+      <div class="tile sage qual"><h3>BHMS</h3><p>Bachelor of Homoeopathic Medicine &amp; Surgery</p></div>
+      <div class="tile qual"><h3>MS (C&amp;PT)</h3><p>Master of Science (Counselling &amp; Psychotherapy)</p></div>
+      <div class="tile qual"><h3>YIC</h3><p>Yoga Instructor’s Certificate</p></div>
+      <div class="tile warm qual"><h3>FHPC</h3><p>Fellowship in Homoeopathic Psychiatry &amp; Counseling</p></div>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="h-services">
+    <h2 id="h-services">Services</h2>
+    <p class="lead">Choose a service to send the clinic a question on WhatsApp.</p>
+    <div class="grid">
+      <a class="tile dark svc wide" data-ask="constitutional homoeopathy" href="https://wa.me/919448579075" target="_blank" rel="noopener">
+        <svg class="sprig" viewBox="0 0 320 400" aria-hidden="true"><use href="#sprig"/></svg>
+        <h3>Constitutional homoeopathy</h3>
+        <p>Individual treatment, with the remedy chosen to match your own constitution.</p>
+        <span class="ask">Ask on WhatsApp</span>
+      </a>
+      <a class="tile svc" data-ask="chronic disease management" href="https://wa.me/919448579075" target="_blank" rel="noopener">
+        <h3>Chronic disease management</h3>
+        <p>Ongoing care for long-standing conditions such as arthritis and respiratory issues.</p>
+        <span class="ask">Ask on WhatsApp</span>
+      </a>
+      <a class="tile sage svc" data-ask="mind and emotional wellness" href="https://wa.me/919448579075" target="_blank" rel="noopener">
+        <h3>Mind and emotional wellness</h3>
+        <p>Homoeopathy and counselling for anxiety, low mood, stress and mental fatigue.</p>
+        <span class="ask">Ask on WhatsApp</span>
+      </a>
+      <a class="tile soft svc" data-ask="paediatric homoeopathy" href="https://wa.me/919448579075" target="_blank" rel="noopener">
+        <h3>Paediatric homoeopathy</h3>
+        <p>Gentle care for children, from colic and teething to behavioural concerns.</p>
+        <span class="ask">Ask on WhatsApp</span>
+      </a>
+      <a class="tile svc" data-ask="skin and hair care" href="https://wa.me/919448579075" target="_blank" rel="noopener">
+        <h3>Skin and hair</h3>
+        <p>Care for concerns such as eczema, psoriasis, acne and hair loss.</p>
+        <span class="ask">Ask on WhatsApp</span>
+      </a>
+      <a class="tile warm svc wide" data-ask="women's health" href="https://wa.me/919448579075" target="_blank" rel="noopener">
+        <svg class="sprig" viewBox="0 0 320 400" aria-hidden="true"><use href="#sprig"/></svg>
+        <h3>Women’s health</h3>
+        <p>Compassionate care for hormonal and menstrual concerns, PCOS and menopause.</p>
+        <span class="ask">Ask on WhatsApp</span>
+      </a>
+    </div>
+  </section>
+
+  <section id="talks" aria-labelledby="h-talks">
+    <h2 id="h-talks">Interviews and talks</h2>
+    <div class="grid">
+      <article class="tile video lead-video">
+        <div class="screen"><img src="https://i.ytimg.com/vi/uTBA-qKdqrg/hqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="cap"><h3>Spark Interviews: Homeopathy, part 1</h3><p>Dr. Bhavana Gururaj with host Sahana Sundar, on Spark Igniting Minds</p><button class="play" type="button" data-video="uTBA-qKdqrg" aria-label="Play video: Spark Interviews, Homeopathy, part 1"><svg aria-hidden="true"><use href="#i-play"/></svg>Play video</button></div>
+      </article>
+      <article class="tile video s-half">
+        <div class="screen"><img src="https://i.ytimg.com/vi/8b7FhXFa9ig/hqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="cap"><h3>Homoeopathy and acne</h3><p>On Vijay Karnataka</p><button class="play" type="button" data-video="8b7FhXFa9ig" aria-label="Play video: Homoeopathy and acne"><svg aria-hidden="true"><use href="#i-play"/></svg>Play video</button></div>
+      </article>
+      <article class="tile video s-half">
+        <div class="screen"><img src="https://i.ytimg.com/vi/sZlJFIoBFwI/hqdefault.jpg" alt="" loading="lazy"></div>
+        <div class="cap"><h3>Common illnesses in the rainy season</h3><p>On Vijay Karnataka</p><button class="play" type="button" data-video="sZlJFIoBFwI" aria-label="Play video: Common illnesses in the rainy season"><svg aria-hidden="true"><use href="#i-play"/></svg>Play video</button></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="verses" aria-labelledby="h-verses">
+    <h2 id="h-verses">Vedic verses on health</h2>
+    <div class="grid">
+      <div class="tile dark verse big">
+        <p class="sa" lang="sa">ॐ सर्वे भवन्तु सुखिनः। सर्वे सन्तु निरामयाः।</p>
+        <p>May all beings be happy. May all beings be free from illness.</p>
+      </div>
+      <div class="tile verse">
+        <p class="sa" lang="sa">“समदोषः समाग्निश्च समधातु मलक्रियाः।<br>प्रसन्नात्मेन्द्रियमनाः स्वस्थ इत्यभिधीयते।”</p>
+        <p>Balanced doshas, mind &amp; soul = true health</p>
+        <p class="src">Sushruta Samhita</p>
+      </div>
+      <div class="tile sage verse">
+        <p class="sa" lang="sa">“अन्नाद् भूतानि जायन्ते।<br>जातान्यन्नेन वर्धन्ते।”</p>
+        <p>“From food all beings are born. Having been born, they grow by food.”</p>
+        <p class="src">Taittiriya Upanishad 2.2</p>
+      </div>
+      <div class="tile verse">
+        <p class="sa" lang="sa">“मन एव मनुष्याणां कारणं बन्धमोक्षयोः।”</p>
+        <p>Mind alone causes bondage or liberation.</p>
+        <p class="src">Maitri Upanishad</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="h-contact">
+    <h2 id="h-contact">Visit the clinic</h2>
+    <div class="grid">
+      <div class="tile map">
+        <iframe title="Google Map showing the clinic’s area in Hosakerehalli, BSK 3rd Stage" src="https://maps.google.com/maps?q=Hosakerehalli+BSK+3rd+Stage+Bengaluru+560085&amp;output=embed&amp;z=15" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <a href="https://share.google/ytImD5sb74cI9Fctl" target="_blank" rel="noopener">Open in Google Maps</a>
+      </div>
+      <div class="tile addr">
+        <h3>Address</h3>
+        <address>Sri Anandaa Rama Dhama<br>#1218, 2nd ‘C’ Main, 2nd Phase,<br>7th Block, Hosakerehalli,<br>BSK 3rd Stage, Bengaluru 560085</address>
+      </div>
+      <div class="tile soft hrs">
+        <h3>Hours</h3>
+        <dl class="hours">
+          <div><dt>Monday to Saturday</dt><dd>10 AM–2 PM<br>6 PM–8 PM</dd></div>
+          <div><dt>Sunday</dt><dd>Closed</dd></div>
+        </dl>
+        <p>Appointments by prior call.</p>
+      </div>
+      <a class="tile reach" style="background:var(--saffron)" href="tel:+919448579075"><span>Call</span><strong>9448579075</strong></a>
+      <a class="tile sage reach" href="https://wa.me/919448579075" target="_blank" rel="noopener"><span>WhatsApp</span><strong>9448579075</strong></a>
+      <a class="tile reach mail" href="mailto:sirisanjeevini21@gmail.com"><span>Email</span><strong>sirisanjeevini21<wbr>@gmail.com</strong></a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© <span id="yr">2027</span> Siri Sanjeevini Health Care</p>
+    <p>Dr. Bhavana Gururaj, Reg. No. A-7667</p>
+  </footer>
+</main>
+
+<div class="bar" id="bar">
+  <a class="call" href="tel:+919448579075">Call</a>
+  <a class="wa" href="https://wa.me/919448579075" target="_blank" rel="noopener">WhatsApp</a>
 </div>
 
-<!-- ABOUT -->
-<section id="about">
-  <div class="section-inner">
-    <div class="about-grid reveal">
-      <div class="about-image-wrap">
-        <div class="about-img-placeholder">
-          <div class="doc-initials-big">BG</div>
-          <div class="doc-name-tag">Dr. Bhavana Gururaj</div>
-          <div class="doc-clinic-tag">Siri Sanjeevini Health Care</div>
-        </div>
-        <div class="about-badge">
-          <span class="num">20+</span>
-          <span class="lbl">Years of Healing</span>
-        </div>
-      </div>
-      <div>
-        <p class="section-label">About the Doctor</p>
-        <h2 class="section-title">Dr. <span>Bhavana Gururaj</span></h2>
-        <div class="section-divider"></div>
-        <p class="section-desc">
-          Dr. Bhavana Gururaj is a highly qualified homoeopathic physician with deep expertise in
-          constitutional homeopathy, yoga therapy, and homoeopathic psychiatry &amp; counseling.
-          Practicing from BSK 3rd Stage, Bengaluru, she offers personalized, gentle, and effective
-          healing rooted in both classical homeopathic principles and ancient Vedic wisdom.
-        </p>
-        <div class="quals-list">
-          <div class="qual-item"><span class="qual-icon">🎓</span> BHMS &ndash; Bachelor of Homoeopathic Medicine &amp; Surgery</div>
-          <div class="qual-item"><span class="qual-icon">🏅</span> MS (C&amp;PT) &ndash; Master of Science (Counselling &amp; Psychotherapy)</div>
-          <div class="qual-item"><span class="qual-icon">🧘</span> YIC &ndash; Yoga Instructor&rsquo;s Certificate</div>
-          <div class="qual-item"><span class="qual-icon">🌟</span> FHPC &ndash; Fellowship in Homoeopathic Psychiatry &amp; Counseling</div>
-          <div class="qual-item"><span class="qual-icon">📋</span> Registration No. A-7667</div>
-        </div>
-        <div class="quote-block">
-          <p class="quote-sanskrit">&ldquo;Dharma Artha Kaama Mookshaanaam Arogyam Moolamuthamam&rdquo;</p>
-          <p class="quote-meaning">
-            &mdash; &ldquo;Health is the fundamental basis for the attainment of all four life goals &mdash;
-            Dharma, Artha, Kama, and Moksha.&rdquo;
-          </p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- SERVICES -->
-<section id="services">
-  <div class="section-inner">
-    <div class="reveal">
-      <p class="section-label">What We Offer</p>
-      <h2 class="section-title">Our <span>Healing Services</span></h2>
-      <div class="section-divider"></div>
-      <p class="section-desc">Personalized treatments rooted in homeopathic philosophy and Vedic principles of wellness.</p>
-    </div>
-    <div class="services-grid">
-      <div class="service-card reveal">
-        <div class="service-icon">🧬</div>
-        <h3 class="service-name">Constitutional Homeopathy</h3>
-        <p class="service-desc">Deep, individualized treatment addressing the root cause of illness by matching your unique constitution with the right remedy.</p>
-        <p class="service-verse">&ldquo;समदोषः समाग्निश्च समधातु मलक्रियाः।<br>प्रसन्नात्मेन्द्रियमनाः स्वस्थ इत्यभिधीयते।&rdquo;<br><span style="color:#6a9e9a; font-style:normal;">&mdash; Sushruta Samhita: Balanced doshas, mind &amp; soul = true health</span></p>
-      </div>
-      <div class="service-card reveal">
-        <div class="service-icon">🌸</div>
-        <h3 class="service-name">Chronic Disease Management</h3>
-        <p class="service-desc">Gentle but powerful remedies for long-standing conditions like diabetes, arthritis, skin disorders, and respiratory issues.</p>
-        <p class="service-verse">&ldquo;रोगस्तु दोषवैषम्यं दोषसाम्यमरोगता।&rdquo;<br><span style="color:#6a9e9a; font-style:normal;">&mdash; Charaka: Disease is imbalance; health is harmony.</span></p>
-      </div>
-      <div class="service-card reveal">
-        <div class="service-icon">🧘</div>
-        <h3 class="service-name">Mind &amp; Emotional Wellness</h3>
-        <p class="service-desc">Addressing anxiety, depression, stress, and mental fatigue through homeopathic medicines and counseling aligned with your mental state.</p>
-        <p class="service-verse">&ldquo;मन एव मनुष्याणां कारणं बन्धमोक्षयोः।&rdquo;<br><span style="color:#6a9e9a; font-style:normal;">&mdash; Maitri Upanishad: Mind alone causes bondage or liberation.</span></p>
-      </div>
-      <div class="service-card reveal">
-        <div class="service-icon">👶</div>
-        <h3 class="service-name">Pediatric Homeopathy</h3>
-        <p class="service-desc">Safe, gentle, and effective treatment for children &mdash; from colic and teething to recurrent infections and behavioral challenges.</p>
-        <p class="service-verse">&ldquo;बालं अमृतस्य पुत्रम्।&rdquo;<br><span style="color:#6a9e9a; font-style:normal;">&mdash; Vedic wisdom: The child is the offspring of immortality.</span></p>
-      </div>
-      <div class="service-card reveal">
-        <div class="service-icon">🌿</div>
-        <h3 class="service-name">Skin &amp; Hair Disorders</h3>
-        <p class="service-desc">Holistic treatment for eczema, psoriasis, alopecia, acne, and other dermatological conditions without side effects.</p>
-        <p class="service-verse">&ldquo;त्वगिन्द्रियं त्वचो ज्ञानम्।&rdquo;<br><span style="color:#6a9e9a; font-style:normal;">&mdash; The skin is the organ of perception of knowledge.</span></p>
-      </div>
-      <div class="service-card reveal">
-        <div class="service-icon">🌙</div>
-        <h3 class="service-name">Women&rsquo;s Health</h3>
-        <p class="service-desc">Compassionate care for hormonal imbalances, PCOS, menstrual disorders, menopause, and fertility support.</p>
-        <p class="service-verse">&ldquo;यत्र नार्यस्तु पूज्यन्ते रमन्ते तत्र देवताः।&rdquo;<br><span style="color:#6a9e9a; font-style:normal;">&mdash; Where women are honored, there divinity flourishes.</span></p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- YOUTUBE INTERVIEWS -->
-<section id="interviews">
-  <div class="ornament" style="top:8%; right:3%;">▶</div>
-  <div class="section-inner">
-    <div class="reveal" style="text-align:center;">
-      <p class="section-label" style="text-align:center;">Media</p>
-      <h2 class="section-title" style="text-align:center;">Dr. Bhavana&rsquo;s <span>Interviews &amp; Talks</span></h2>
-      <div class="section-divider" style="margin:0 auto 20px;"></div>
-      <p class="section-desc" style="margin:0 auto; text-align:center;">
-        Watch Dr. Bhavana Gururaj share her expertise on homoeopathy, wellness, and holistic healing
-        in these interviews and educational talks.
-      </p>
-    </div>
-    <div class="yt-grid">
-      <!-- VIDEO CARD 1 -->
-      <div class="yt-card reveal" id="yt-card-1">
-        <div class="yt-placeholder" id="yt-thumb-1">
-          <div class="yt-placeholder-inner">
-            <div class="yt-play-btn">▶</div>
-            <span class="yt-placeholder-text">Interview Video 1</span>
-          </div>
-        </div>
-        <div class="yt-card-body">
-          <div class="yt-card-title">Interview &ndash; Homoeopathy &amp; Holistic Healing</div>
-          <div class="yt-card-desc">Dr. Bhavana Gururaj speaks about constitutional homoeopathy and its role in treating chronic conditions naturally.</div>
-        </div>
-      </div>
-      <!-- VIDEO CARD 2 -->
-      <div class="yt-card reveal" id="yt-card-2">
-        <div class="yt-placeholder" id="yt-thumb-2">
-          <div class="yt-placeholder-inner">
-            <div class="yt-play-btn">▶</div>
-            <span class="yt-placeholder-text">Interview Video 2</span>
-          </div>
-        </div>
-        <div class="yt-card-body">
-          <div class="yt-card-title">Talk &ndash; Mind, Body &amp; Homoeopathic Psychiatry</div>
-          <div class="yt-card-desc">Insights on the connection between mental wellness and homoeopathic counseling from Dr. Bhavana.</div>
-        </div>
-      </div>
-      <!-- VIDEO CARD 3 -->
-      <div class="yt-card reveal" id="yt-card-3">
-        <div class="yt-placeholder" id="yt-thumb-3">
-          <div class="yt-placeholder-inner">
-            <div class="yt-play-btn">▶</div>
-            <span class="yt-placeholder-text">Interview Video 3</span>
-          </div>
-        </div>
-        <div class="yt-card-body">
-          <div class="yt-card-title">Session &ndash; Yoga &amp; Homoeopathy Integration</div>
-          <div class="yt-card-desc">Dr. Bhavana on how yoga and homoeopathy complement each other for complete wellness.</div>
-        </div>
-      </div>
-      <!-- VIDEO CARD 4 -->
-      <div class="yt-card reveal" id="yt-card-4">
-        <div class="yt-placeholder" id="yt-thumb-4">
-          <div class="yt-placeholder-inner">
-            <div class="yt-play-btn">▶</div>
-            <span class="yt-placeholder-text">Interview Video 4</span>
-          </div>
-        </div>
-        <div class="yt-card-body">
-          <div class="yt-card-title">Interview &ndash; Dr. Bhavana on Homoeopathic Practice</div>
-          <div class="yt-card-desc">Dr. Bhavana Gururaj discusses her approach to homoeopathic treatment and patient care.</div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- STATS -->
-<section id="stats">
-  <div class="section-inner" style="padding: 60px 24px;">
-    <div class="stats-grid reveal">
-      <div class="stat-item"><div class="stat-num" id="stat1">0</div><div class="stat-label">Patients Healed</div></div>
-      <div class="stat-item"><div class="stat-num" id="stat2">0</div><div class="stat-label">Years of Practice</div></div>
-      <div class="stat-item"><div class="stat-num" id="stat3">0</div><div class="stat-label">Conditions Treated</div></div>
-      <div class="stat-item"><div class="stat-num" id="stat4">0</div><div class="stat-label">Satisfaction Rate %</div></div>
-    </div>
-  </div>
-</section>
-
-<!-- VEDIC WISDOM -->
-<section id="vedas">
-  <div class="ornament" style="top:10%; left:2%;">ॐ</div>
-  <div class="ornament" style="bottom:10%; right:2%; animation-delay:3s;">🌸</div>
-  <div class="section-inner">
-    <div class="reveal" style="text-align:center;">
-      <p class="section-label" style="text-align:center;">Ancient Wisdom</p>
-      <h2 class="section-title" style="text-align:center;">Vedic <span>Verses on Health</span></h2>
-      <div class="section-divider" style="margin:0 auto 20px;"></div>
-      <p class="section-desc" style="margin:0 auto; text-align:center;">
-        Our healing philosophy is inspired by the eternal wisdom of the Vedas &mdash; the world&rsquo;s oldest holistic health scriptures.
-      </p>
-    </div>
-    <div class="vedas-grid">
-      <div class="veda-card reveal">
-        <div class="veda-om">ॐ</div>
-        <span class="veda-source">Rigveda 10.137.7</span>
-        <p class="veda-text">&ldquo;आपो हि ष्ठा मयोभुवस्ता न ऊर्जे दधातन।<br>महे रणाय चक्षसे।&rdquo;</p>
-        <p class="veda-translation">&ldquo;O Waters, you are indeed the source of well-being. Grant us energy, grant us the sight of great joy.&rdquo; Water &mdash; the first medicine &mdash; is sacred and healing.</p>
-      </div>
-      <div class="veda-card reveal">
-        <div class="veda-om">🌿</div>
-        <span class="veda-source">Charaka Samhita 1.1</span>
-        <p class="veda-text">&ldquo;शरीरमाद्यं खलु धर्मसाधनम्।&rdquo;</p>
-        <p class="veda-translation">&ldquo;The body is indeed the primary means of fulfilling all duties (dharma).&rdquo; &mdash; Taking care of our body is our first sacred responsibility.</p>
-      </div>
-      <div class="veda-card reveal">
-        <div class="veda-om">☀️</div>
-        <span class="veda-source">Taittiriya Upanishad 2.2</span>
-        <p class="veda-text">&ldquo;अन्नाद् भूतानि जायन्ते।<br>जातान्यन्नेन वर्धन्ते।&rdquo;</p>
-        <p class="veda-translation">&ldquo;From food all beings are born. Having been born, they grow by food.&rdquo; &mdash; Right nutrition is the root of life itself.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section id="contact">
-  <div class="section-inner">
-    <div class="reveal" style="margin-bottom:50px;">
-      <p class="section-label">Reach Us</p>
-      <h2 class="section-title">Visit <span>Siri Sanjeevini</span></h2>
-      <div class="section-divider"></div>
-      <p class="section-desc">We are here to help you on your journey to wellness. Call us or visit our clinic in Bengaluru.</p>
-    </div>
-    <div class="contact-grid reveal">
-      <div class="contact-info">
-        <div class="contact-item">
-          <div class="contact-icon">📍</div>
-          <div>
-            <div class="contact-label">Clinic Address</div>
-            <div class="contact-value">
-              <strong>Sri Anandaa Rama Dhama</strong><br>
-              # 1218, 2nd &lsquo;C&rsquo; Main, 2nd Phase,<br>
-              7th Block, Hosakerehalli,<br>
-              BSK 3rd Stage, Bengaluru &ndash; 560085
-            </div>
-          </div>
-        </div>
-        <a href="tel:9448579075" class="contact-item">
-          <div class="contact-icon">📞</div>
-          <div>
-            <div class="contact-label">Phone / Appointments</div>
-            <div class="contact-value" style="font-size:1.25rem; font-weight:700; color:var(--gold-light);">9448579075</div>
-          </div>
-        </a>
-        <a href="mailto:sirisanjeevini21@gmail.com" class="contact-item">
-          <div class="contact-icon">📧</div>
-          <div>
-            <div class="contact-label">Email</div>
-            <div class="contact-value">sirisanjeevini21@gmail.com</div>
-          </div>
-        </a>
-        <div class="contact-item">
-          <div class="contact-icon">⏰</div>
-          <div>
-            <div class="contact-label">Clinic Hours</div>
-            <div class="contact-value">Mon &ndash; Sat: 10:00 AM &ndash; 2:00 PM &amp; 6:00 PM &ndash; 8:00 PM<br>Sunday: Closed</div>
-          </div>
-        </div>
-        <div class="call-card">
-          <div class="call-card-title">Book an Appointment</div>
-          <div class="call-card-sub">Call or WhatsApp Dr. Bhavana directly</div>
-          <a href="tel:9448579075" class="phone-link">📞&nbsp; 9448579075</a><br><br>
-          <a href="mailto:sirisanjeevini21@gmail.com" class="email-link">✉️&nbsp; sirisanjeevini21@gmail.com</a>
-          <div class="appt-note">
-            🕐 Appointments by prior call only. Walk-ins subject to availability.<br>
-            For queries, WhatsApp on the number above.
-          </div>
-        </div>
-      </div>
-      <div>
-        <div class="map-wrap">
-          <iframe
-            title="Siri Sanjeevini Health Care Location"
-            src="https://maps.google.com/maps?q=Hosakerehalli+BSK+3rd+Stage+Bengaluru+560085&output=embed&z=15"
-            allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade">
-          </iframe>
-          <a href="https://share.google/ytImD5sb74cI9Fctl" target="_blank" rel="noopener noreferrer" class="map-link-btn">
-            📍 Open in Google Maps
-          </a>
-        </div>
-        <div class="quote-block" style="margin-top:24px;">
-          <p class="quote-sanskrit">चिकित्सकः सहायश्च भैषज्यं रोगिण एव च।<br>चत्वार एव सम्पन्नाः रोगस्यौषधमुच्यते।।</p>
-          <p class="quote-meaning">&mdash; Charaka Samhita: The physician, caregiver, medicine, and patient &mdash; these four together constitute the healing.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- FOOTER -->
-<footer>
-  <div class="footer-logo">Siri Sanjeevini Health Care</div>
-  <div class="footer-doctor">Dr. Bhavana Gururaj &nbsp;&middot;&nbsp; BHMS &middot; MS (C&amp;PT) &middot; YIC &middot; FHPC &middot; Reg. A-7667</div>
-  <p class="footer-verse">&ldquo;Dharma Artha Kaama Mookshaanaam Arogyam Moolamuthamam&rdquo;</p>
-  <div class="footer-links">
-    <a href="#about">About</a>
-    <a href="#services">Services</a>
-    <a href="#interviews">Interviews</a>
-    <a href="#vedas">Vedic Wisdom</a>
-    <a href="#contact">Contact</a>
-    <a href="tel:9448579075">📞 9448579075</a>
-    <a href="mailto:sirisanjeevini21@gmail.com">✉️ Email</a>
-  </div>
-  <p class="footer-copy">&copy; 2025 Siri Sanjeevini Health Care &middot; # 1218, Sri Anandaa Rama Dhama, BSK 3rd Stage, Bengaluru &ndash; 560085</p>
-</footer>
-
 <script>
-  // PARTICLES
-  const canvas = document.getElementById('particles');
-  const ctx = canvas.getContext('2d');
-  function resizeCanvas(){ canvas.width = window.innerWidth; canvas.height = window.innerHeight; }
-  resizeCanvas();
-  window.addEventListener('resize', resizeCanvas);
-  const particles = Array.from({length:55}, () => ({
-    x: Math.random()*canvas.width, y: Math.random()*canvas.height,
-    r: Math.random()*2.5+0.5, dx:(Math.random()-0.5)*0.3, dy:(Math.random()-0.5)*0.3,
-    alpha: Math.random()*0.5+0.1, color: Math.random()>0.5?'212,169,42':'192,24,94'
-  }));
-  function animateParticles(){
-    ctx.clearRect(0,0,canvas.width,canvas.height);
-    particles.forEach(p=>{
-      p.x+=p.dx; p.y+=p.dy;
-      if(p.x<0||p.x>canvas.width) p.dx*=-1;
-      if(p.y<0||p.y>canvas.height) p.dy*=-1;
-      ctx.beginPath(); ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
-      ctx.fillStyle=`rgba(${p.color},${p.alpha})`; ctx.fill();
-    });
-    requestAnimationFrame(animateParticles);
-  }
-  animateParticles();
+(function () {
+  'use strict';
+  var $ = function (id) { return document.getElementById(id); };
 
-  // SCROLL REVEAL
-  const reveals = document.querySelectorAll('.reveal');
-  const revealObs = new IntersectionObserver((entries)=>{
-    entries.forEach((e,i)=>{
-      if(e.isIntersecting){ setTimeout(()=>e.target.classList.add('visible'),i*80); revealObs.unobserve(e.target); }
-    });
-  },{threshold:0.1});
-  reveals.forEach(el=>revealObs.observe(el));
+  // ---- Clinic hours (India time). Edit here if the timings change. ----
+  var SESSIONS = [[10, 14], [18, 20]];   // 24-hour clock
+  var CLOSED_DAY = 0;                    // 0 = Sunday
+  var DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
 
-  // COUNTER
-  const counters=[{id:'stat1',target:5000,suffix:'+'},{id:'stat2',target:20,suffix:'+'},{id:'stat3',target:150,suffix:'+'},{id:'stat4',target:98,suffix:'%'}];
-  const statObs = new IntersectionObserver((entries)=>{
-    entries.forEach(e=>{
-      if(e.isIntersecting){
-        counters.forEach(c=>{
-          const el=document.getElementById(c.id); let cur=0; const step=c.target/80;
-          const timer=setInterval(()=>{ cur=Math.min(cur+step,c.target); el.textContent=Math.floor(cur).toLocaleString()+c.suffix; if(cur>=c.target) clearInterval(timer); },20);
-        });
-        statObs.disconnect();
+  function clock(h) { return (h % 12 || 12) + (h < 12 ? ' AM' : ' PM'); }
+
+  // India is UTC+5:30 all year, so this is right whatever the visitor's own time zone.
+  function clinicStatus(date) {
+    var ist = new Date(date.getTime() + 330 * 60000);
+    var day = ist.getUTCDay();
+    var hour = ist.getUTCHours() + ist.getUTCMinutes() / 60;
+    var out = { open: false, day: day, hour: hour, next: '' };
+    if (day !== CLOSED_DAY) {
+      for (var i = 0; i < SESSIONS.length; i++) {
+        if (hour < SESSIONS[i][0]) { out.next = 'Opens at ' + clock(SESSIONS[i][0]) + ' today'; return out; }
+        if (hour < SESSIONS[i][1]) { out.open = true; out.next = 'Until ' + clock(SESSIONS[i][1]) + ' today'; return out; }
       }
-    });
-  },{threshold:0.4});
-  statObs.observe(document.getElementById('stats'));
+    }
+    var ahead = 1;
+    while ((day + ahead) % 7 === CLOSED_DAY) ahead++;
+    out.next = 'Opens ' + (ahead === 1 ? 'tomorrow' : 'on ' + DAYS[(day + ahead) % 7]) + ' at ' + clock(SESSIONS[0][0]);
+    return out;
+  }
+  window.clinicStatus = clinicStatus;
 
-  // NAV
-  window.addEventListener('scroll',()=>{
-    document.querySelector('nav').style.background=window.scrollY>50?'rgba(4,15,14,0.97)':'rgba(6,32,30,0.85)';
+  function paint() {
+    var s = clinicStatus(new Date());
+    $('status').classList.toggle('is-open', s.open);
+    $('st-title').textContent = s.open ? 'Open now' : 'Closed now';
+    $('st-next').textContent = s.next;
+    $('day').classList.toggle('sunday', s.day === CLOSED_DAY);
+    var inView = s.day !== CLOSED_DAY && s.hour >= 9 && s.hour <= 21;   // the bar runs 9 AM to 9 PM
+    $('now').hidden = !inView;
+    $('now').style.left = ((s.hour - 9) / 12 * 100) + '%';
+  }
+  paint();
+  setInterval(paint, 30000);
+  document.addEventListener('visibilitychange', function () { if (!document.hidden) paint(); });
+
+  // Service tiles open WhatsApp with the question started
+  document.querySelectorAll('[data-ask]').forEach(function (a) {
+    a.href += '?text=' + encodeURIComponent('Namaste, I would like to ask about ' + a.dataset.ask + '.');
   });
 
-  // YT embed helper
-  function embedYT(thumbId, videoId) {
-    const thumb = document.getElementById(thumbId);
-    if (!thumb || !videoId) return;
-    const wrap = document.createElement('div');
-    wrap.className = 'yt-embed';
-    const iframe = document.createElement('iframe');
-    iframe.src = 'https://www.youtube.com/embed/' + videoId + '?rel=0';
-    iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
-    iframe.allowFullscreen = true;
-    iframe.loading = 'lazy';
-    wrap.appendChild(iframe);
-    thumb.parentNode.replaceChild(wrap, thumb);
+  // YouTube loads only when someone presses play
+  document.querySelectorAll('[data-video]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var card = b.closest('.video');
+      var f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + b.dataset.video + '?autoplay=1&rel=0';
+      f.title = b.getAttribute('aria-label').replace('Play video: ', '');
+      f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      f.referrerPolicy = 'strict-origin-when-cross-origin';
+      f.allowFullscreen = true;
+      card.querySelector('.screen').replaceChildren(f);
+      b.remove();
+      f.focus();
+    });
+  });
+
+  // Phone call bar appears once the first tiles have scrolled away
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (e) {
+      $('bar').classList.toggle('show', !e[0].isIntersecting);
+    }).observe($('hero'));
   }
-  // YouTube video embeds
-  embedYT('yt-thumb-1', '8b7FhXFa9ig');
-  embedYT('yt-thumb-2', '8b7FhXFa9ig');
-  embedYT('yt-thumb-3', 'uTBA-qKdqrg');
-  embedYT('yt-thumb-4', 'sZlJFIoBFwI');
+  $('yr').textContent = new Date().getFullYear();
+})();
 </script>
 </body>
 </html>
